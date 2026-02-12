@@ -1,0 +1,34 @@
+@import 'variables';
+@import 'mixins';
+
+w-card {
+  height: 100%;
+}
+
+card {
+  text-align: start !important;
+  
+  &-img-top {
+    height: 180px !important;
+  }
+}
+
+glass-card {
+  @include glass-card;
+  box-shadow: $card-shadow;
+  
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: $card-shadow-hover;
+  }
+}
+
+picpro {
+  border-radius: $border-radius-md $border-radius-md 0 0;
+}
+
+btn-buy {
+  background: $navbar-bg;
+  color: rgba(25,25,25,0.87);
+  border-radius: $border-radius-lg;
+}

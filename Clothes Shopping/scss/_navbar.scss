@@ -1,0 +1,25 @@
+@import 'variables';
+
+navbar {
+  background-color: $navbar-bg !important;
+  position: fixed;
+  box-shadow: $navbar-shadow;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1030;
+  transition: all $transition-fast ease;
+  padding: $spacer 0;
+}
+
+nav-link {
+  color: $text-primary;
+  
+  &:hover {
+    color: darkslategrey;
+  }
+}
+
+stylfot {
+  background-color: darkslategrey;
+}

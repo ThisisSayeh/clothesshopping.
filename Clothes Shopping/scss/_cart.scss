@@ -1,0 +1,22 @@
+@import 'variables';
+
+img-table {
+  width: 50px !important;
+  height: 50px !important;
+  border-radius: $border-radius-full !important;
+}
+
+img-btn {
+  width: 25px !important;
+  height: 25px !important;
+  border-radius: $border-radius-circle;
+  transition: all ease-in-out $transition-slow;
+}
+
+textstyl {
+  color: black;
+  
+  &ghaymat {
+    color: $success-color;
+  }
+}

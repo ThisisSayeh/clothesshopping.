@@ -1,0 +1,15 @@
+@import 'variables';
+@import 'mixins';
+
+// فونت‌ها
+ff-black {
+  font-family: $font-black;
+}
+
+body {
+  direction: rtl;
+  background-color: var(--bs-white-rgb);
+  color: #000000;
+  font-family: $font-main;
+  @include fade-in;
+}

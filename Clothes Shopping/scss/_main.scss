@@ -1,0 +1,26 @@
+@import "variables";
+@import "mixins";
+@import "reset";
+@import "typography";
+@import "navbar";
+@import "cards";
+@import "cart";
+@import "footer";
+@import "fonts";
+
+
+btn-main {
+  background: $btn-bg;
+  @include button-base;
+  border-radius: $border-radius-sm;
+  color: black;
+  
+  &:hover {
+    @include box-shadow($box-shadow-hover);
+    background-color: whitesmoke;
+  }
+}
+
+shaobox {
+  @include box-shadow($box-shadow-sm);
+}

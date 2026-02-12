@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/bootstrap.rtl.min.css">
+<link rel="stylesheet" href="assets/css/main.css">
+
+    <title>sayeh mode</title>
+  <link rel="icon" href="icon.svg">
+</head>
+
+<body style="direction: ltr; text-align: left;">
+<header>
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container-fluid px-3 px-sm-4">
+            <a class="navbar-brand ff-black text-black" style="font-size: 1.5rem;" href="#">
+                    Sayeh mode Clotheing Store
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navigator">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse  bg-opacity-85 rounded-3 p-3 p-lg-0" id="navigator">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0 text-center ff-black">
+                    <li class="nav-item">
+                        <a class="nav-link px-4 py-2 textstyl" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link px-4 py-2 textstyl" href="#">Cart</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link px-4 py-2 textstyl" href="#">Call with Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link  px-4 py-2 textstyl" href="#">About Us</a>
+                    </li>
+                </ul>
+                <div class="d-flex mt-3 mt-lg-0 justify-content-center ">
+                    <a href="#" class="btn btn-main rounded-5">
+                        Login / sign-up
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+</header>
+
+    <main class="container-fluid mt-5 pt-5 px-2 px-sm-3">
+        <div class="row g-2 g-lg-3">
+            <!-- محصولات -->
+            <div class="col-12 col-lg-8 p-1 p-sm-2 p-md-3">
+                <h3 class="ff-black text-center text-black mb-3 mb-sm-4 text-danger">products</h3>
+
+                <div class="row g-2 g-sm-3">
+                    <!-- محصول 1 -->
+                    <div class="col-6 col-sm-4 col-md-3">
+                        <div class="card glass-card h-100">
+                            <img src="assets/image/products/product1.jpg"
+                                class="card-img-top img-fluid w-100 picpro"  style="height: 180px; object-fit: cover;"
+                                alt="product 1">
+                            <div class="card-body p-2 p-sm-3">
+                                <h5 class="ff-black card-title textstyl mb-1" style="font-size: 0.95rem;">Women`s Hoodie</h5>
+                                <p class="card-text text-black-emphasis small mb-2">Breshka</p>
+                            </div>
+                            <div class="card-footer p-2 p-sm-3 d-flex flex-column flex-sm-row justify-content-between align-items-center">
+                                <button onclick="add(1)" class="btn btn-buy ff-black btn-sm mb-2 mb-sm-0 w-100 w-sm-auto">Add TO Cart</button>
+                                <span class="gheymat ff-bold textstylghaymat text-center" style="font-size: 0.9rem;">
+                                    <span id="price1">8.0</span> $
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- محصول 2 -->
+                    <div class="col-6 col-sm-4 col-md-3">
+                        <div class="card glass-card h-100">
+                            <img src="assets/image/products/product2.jpg"
+                                class="card-img-top img-fluid w-100 picpro" style="height: 180px; object-fit: cover;"
+                                alt="product 2">
+                            <div class="card-body p-2 p-sm-3">
+                                <h5 class="ff-black card-title textstyl mb-1" style="font-size: 0.95rem;">Men`s Hoodie</h5>
+                                <p class="card-text text-light-emphasis small mb-2">H&M</p>
+                            </div>
+                            <div class="card-footer p-2 p-sm-3 d-flex flex-column flex-sm-row justify-content-between align-items-center">
+                                <button onclick="add(2)" class="btn btn-buy ff-black btn-sm mb-2 mb-sm-0 w-100 w-sm-auto">Add TO Cart</button>
+                                <span class="gheymat ff-bold textstylghaymat text-center" style="font-size: 0.9rem;">
+                                    <span id="price2">3.5</span> $
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- محصول 3 -->
+                    <div class="col-6 col-sm-4 col-md-3">
+                        <div class="card glass-card h-100">
+                            <img src="assets/image/products/product3.jpg"
+                                class="card-img-top img-fluid w-100 picpro" style="height: 180px; object-fit: cover;"
+                                alt="product 3">
+                            <div class="card-body p-2 p-sm-3">
+                                <h5 class="ff-black card-title textstyl mb-1" style="font-size: 0.95rem;">Unisex Sweatshirt</h5>
+                                <p class="card-text text-light-emphasis small mb-2">Urban Outfitters</p>
+                            </div>
+                            <div class="card-footer p-2 p-sm-3 d-flex flex-column flex-sm-row justify-content-between align-items-center">
+                                <button onclick="add(3)" class="btn btn-buy ff-black btn-sm mb-2 mb-sm-0 w-100 w-sm-auto">Add TO Cart</button>
+                                <span class="gheymat ff-bold textstylghaymat text-center" style="font-size: 0.9rem;">
+                                    <span id="price3">5.0</span> $
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- محصول 4 -->
+                    <div class="col-6 col-sm-4 col-md-3">
+                        <div class="card glass-card h-100">
+                            <img src="assets/image/products/product4.jpg"
+                                class="card-img-top img-fluid w-100 picpro" style="height: 180px; object-fit: cover;"
+                                alt="product 4">
+                            <div class="card-body p-2 p-sm-3">
+                                <h5 class="ff-black card-title textstyl mb-1" style="font-size: 0.95rem;">Unisex Bag</h5>
+                                <p class="card-text text-light-emphasis small mb-2">Everlane</p>
+                            </div>
+                            <div class="card-footer p-2 p-sm-3 d-flex flex-column flex-sm-row justify-content-between align-items-center">
+                                <button onclick="add(4)" class="btn btn-buy ff-black btn-sm mb-2 mb-sm-0 w-100 w-sm-auto">Add TO Cart</button>
+                                <span class="gheymat ff-bold textstylghaymat text-center" style="font-size: 0.9rem;">
+                                    <span id="price4">3.8</span> $
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- محصول 5 -->
+                    <div class="col-6 col-sm-4 col-md-3">
+                        <div class="card glass-card h-100">
+                            <img src="assets/image/products/product5.jpg"
+                                class="card-img-top img-fluid w-100 picpro" style="height: 180px; object-fit: cover;"
+                                alt="product 5">
+                            <div class="card-body p-2 p-sm-3">
+                                <h5 class="ff-black card-title textstyl mb-1" style="font-size: 0.95rem;">Women`s jeans</h5>
+                                <p class="card-text text-light-emphasis small mb-2">Zara</p>
+                            </div>
+                            <div class="card-footer p-2 p-sm-3 d-flex flex-column flex-sm-row justify-content-between align-items-center">
+                                <button onclick="add(5)" class="btn btn-buy ff-black btn-sm mb-2 mb-sm-0 w-100 w-sm-auto">Add TO Cart</button>
+                                <span class="gheymat ff-bold textstylghaymat text-center" style="font-size: 0.9rem;">
+                                    <span id="price5">7.0</span> $
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- محصول 6 -->
+                    <div class="col-6 col-sm-4 col-md-3">
+                        <div class="card glass-card h-100">
+                            <img src="assets/image/products/product7.jpg"
+                                class="card-img-top img-fluid w-100 picpro" style="height: 180px; object-fit: cover;"
+                                alt="product 6">
+                            <div class="card-body p-2 p-sm-3">
+                                <h5 class="ff-black card-title textstyl mb-1" style="font-size: 0.95rem;">Women`s Sneakers</h5>
+                                <p class="card-text text-light-emphasis small mb-2">Adidas</p>
+                            </div>
+                            <div class="card-footer p-2 p-sm-3 d-flex flex-column flex-sm-row justify-content-between align-items-center">
+                                <button onclick="add(6)" class="btn btn-buy ff-black btn-sm mb-2 mb-sm-0 w-100 w-sm-auto">Add TO Cart</button>
+                                <span class="gheymat ff-bold textstylghaymat text-center" style="font-size: 0.9rem;">
+                                    <span id="price6">6.5</span> $
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- محصول 7 -->
+                    <div class="col-6 col-sm-4 col-md-3">
+                        <div class="card glass-card h-100">
+                            <img src="assets/image/products/product6.jpg"
+                                class="card-img-top img-fluid w-100 picpro" style="height: 180px; object-fit: cover;"
+                                alt="product 7">
+                            <div class="card-body p-2 p-sm-3">
+                                <h5 class="ff-black card-title textstyl mb-1" style="font-size: 0.95rem;">Men`s Shorts</h5>
+                                <p class="card-text text-light-emphasis small mb-2">Levi`s</p>
+                            </div>
+                            <div class="card-footer p-2 p-sm-3 d-flex flex-column flex-sm-row justify-content-between align-items-center">
+                                <button onclick="add(7)" class="btn btn-buy ff-black btn-sm mb-2 mb-sm-0 w-100 w-sm-auto">Add TO Cart</button>
+                                <span class="gheymat ff-bold textstylghaymat text-center" style="font-size: 0.9rem;">
+                                    <span id="price7">8.0</span> $
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- محصول 8 -->
+                    <div class="col-6 col-sm-4 col-md-3">
+                        <div class="card glass-card h-100">
+                            <img src="assets/image/products/product8.jpg"
+                                class="card-img-top img-fluid w-100 picpro" style="height: 180px; object-fit: cover;"
+                                alt="product 8">
+                            <div class="card-body p-2 p-sm-3">
+                                <h5 class="ff-black card-title textstyl mb-1" style="font-size: 0.95rem;">Men`s Sneakers</h5>
+                                <p class="card-text text-light-emphasis small mb-2">Vans</p>
+                            </div>
+                            <div class="card-footer p-2 p-sm-3 d-flex flex-column flex-sm-row justify-content-between align-items-center">
+                                <button onclick="add(8)" class="btn btn-buy ff-black btn-sm mb-2 mb-sm-0 w-100 w-sm-auto">Add TO Cart</button>
+                                <span class="gheymat ff-bold textstylghaymat text-center" style="font-size: 0.9rem;">
+                                    <span id="price8">3.5</span> $
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- سبد خرید -->
+            <div class="col-12 col-lg-4 p-1 p-sm-2 p-md-3">
+                <div class="border rounded-5 p-2 p-sm-3 shaobox">
+                    <h3 class="ff-black text-center textstylghaymat border-bottom border-black pb-2 mb-3" style="font-size: 1.5rem;">Your Cart</h3>
+
+                    <div class="table-responsive">
+                        <table class="table table-white table-striped text-center" id="buypanel">
+<thead>
+    <tr class="ff-black">
+        <th class="text-nowrap" style="font-size: 0.9rem;">product</th>
+        <th class="text-nowrap" style="font-size: 0.9rem;">number</th>
+        <th class="text-nowrap" style="font-size: 0.9rem;">price</th>
+        <th class="text-nowrap" style="font-size: 0.9rem;">delete</th>
+    </tr>
+</thead>
+                            <tbody>
+                                
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="bg-gradient p-2 p-sm-3 rounded-3 mt-3">
+    <div class="d-flex justify-content-between mb-2">
+        <span class="ff-black" style="font-size: 0.9rem;">all price:</span>
+        <span class="ff-bold" id="totalprice" style="font-size: 0.9rem;">0 $</span>
+    </div>
+    <div class="d-flex justify-content-between mb-2">
+        <span class="ff-black" style="font-size: 0.9rem;">discount:</span>
+        <span class="ff-bold text-success" id="takhfifprice" style="font-size: 0.9rem;">0 $</span>
+    </div>
+    <div class="d-flex justify-content-between mb-3">
+        <span class="ff-black" style="font-size: 0.9rem;">final price:</span>
+        <span class="ff-bold" id="allprice" style="font-size: 1rem;">0 $</span>
+    </div>
+    <button class="btn btn-success rounded-4 w-100 ff-black py-2">Pay Order</button>
+</div>
+                </div>
+            </div>
+        </div>
+    </main>
+<footer class="stylfot">
+    <div class="container-fluid">
+        <div class="row px-3 px-sm-4 px-md-5 py-4">
+            <div class="col-lg-4 col-md-6 mb-4">
+                <h4 class="ff-bold mb-3 text-light">Clothes Shopping</h4>
+                <p class="text-light">As you know,we are a new brand of digital web.<hr>Dress more attractively with us.</p>
+                <div class="d-flex gap-3 mt-3">
+                    <a href="#" class="btn btn-outline-light rounded-circle d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;">
+                        <img src="assets/image/logo/instagram.jpg" alt="instagram" class="img-btn">
+                    </a>
+                    <a href="#" class="btn btn-outline-light rounded-circle d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;">
+                        <img src="assets/image/logo/telegram.png" alt="telegram" class="img-btn">
+                    </a>
+                    <a href="#" class="btn btn-outline-light rounded-circle d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;">
+                        <img src="assets/image/logo/whatsapp.png" alt="whatsapp" class="img-btn">
+                    </a>
+
+                </div>
+            </div>
+            
+            <div class="col-lg-2 col-md-6 mb-4">
+                <h4 class="ff-bold mb-3 text-light">Links</h4>
+                <ul class="list-unstyled">
+                    <li class="mb-2"><a href="#" class="text-light text-decoration-none"> Home</a></li>
+                    <li class="mb-2"><a href="#" class="text-light text-decoration-none"> Products</a></li>
+                    <li class="mb-2"><a href="#" class="text-light text-decoration-none"> Cart</a></li>
+                    <li class="mb-2"><a href="#" class="text-light text-decoration-none"> About Us</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-4">
+                <h4 class="ff-bold mb-3 text-light">Contact Us</h4>
+                <ul class="list-unstyled text-light">
+                    <li class="mb-2 d-flex align-items-start">
+                        <span>Tehran ...</span>
+                    </li>
+                    <li class="mb-2 d-flex align-items-center">
+                        <span>+98 936 *** 1993</span>
+                    </li>
+                    <li class="mb-2 d-flex align-items-center">
+                        <span>support@Clothes.shop</span>
+                    </li>
+                </ul>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-4">
+                <h4 class="ff-bold mb-3 text-light">what's new?</h4>
+                <p class="text-light mb-3">Send us your email to be informed of offers sooner than others!</p>
+                <div class="input-group">
+                    <input type="email" class="form-control rounded-start" placeholder="Enter your email">
+                    <button class="btn btn-success rounded-end text-light" type="button">
+                        send
+                    </button>
+                </div>
+            </div>
+        </div>
+    
+        <div class="row border-top border-secondary pt-3">
+            <div class="col-12 text-center">
+                <p class="text-light mb-0">2026 all copy right will check</p>
+                <p class="text-light mt-1">
+                    Designed By sayeh Sohrabi
+                </p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <script src="assets/js/jquery-3.7.1.min.js"></script>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,144 @@
+@import url(Font.css);
+
+/* ریست کردن مارجینن ها دادن اینمیشن ها */
+* {
+  margin: 0;
+  padding: 0;
+  text-decoration: none !important;
+  list-style-type: none;
+  box-sizing: border-box;
+  transition: all ease-in-out 0.5s;
+}
+
+/* اینجا فونت ها فراخوان شده */
+/*
+ اگر بخوام توضیح بدمش میشه از کد اول که ما اومدیم ایمپورت کردیم
+ داخلش فونت ها با فونت فیس اینا تعریف شده و اینجا فراخوانی شده 
+ که بتونیم با کلاس به المنت هامون فونت بدیم.
+*/
+.ff-black {
+  font-family: ff-black, sans-serif;
+}
+
+
+:root {
+  scroll-behavior: smooth;
+    --dark-bg: #0f0f13;
+    --darker-bg: #08080b;
+  --main-color: #4a6fa5;
+  /* رنگ اصلی سایت */
+  --accent-color: #5d8bf4;
+  /* آبی روشن تر از هاور */
+    --text-primary: #e0e0e0;
+    --text-secondary: #a0a0a0;
+  --gradient-primary: white ;
+  /* گردینت آبی */
+  --glass-effect: rgba(70, 70, 70, 0.39);
+}
+
+body {
+  direction: rtl;
+  background-color: var(--bs-white-rgb);
+  color: var(#000000);
+  font-family: ff-main, sans-serif;
+  animation: loading forwards 0.5s;
+}
+@keyframes loading {
+  from{
+    opacity: 0;
+  }
+  to{
+    opacity: 1;
+  }
+}
+/* دکمه‌های اصلی */
+.btn-main {
+  background: #F7F7F7;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 50px;
+  font-weight: bold;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+  transition: all 0.4s;
+  border-radius:7px;
+  color: black;
+}
+.shaobox{
+  box-shadow: rgba(52,52,52,0.17) 1px 1px 10px;
+}
+.btn-main:hover {
+  box-shadow: 1px 1px 3px grey;
+  background-color: whitesmoke;
+}
+/* نوبار */
+.navbar {
+  background-color:moccasin !important;
+  position: fixed;
+  box-shadow:cornsilk 1px 1px 10px;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1030;
+  transition: all 0.3s ease;
+  padding: 1rem 0;
+}
+.stylfot{
+  background-color: darkslategrey;
+}
+
+.nav-link {
+  color: var(--text-primary);
+}
+
+.nav-link:hover {
+  color: darkslategrey;
+}
+/* کلاس های مربوط به کارت محصولات */
+.w-card{
+  height: 100%;
+}
+.card{
+  text-align: start !important;
+}
+.btn-buy{
+  background: moccasin;
+  color:rgba(25,25,25,0.87);
+  border-radius: 20px;
+}
+.card-img-top{
+  height: 180px !important;
+}
+.glass-card {
+    background: var(#18255b);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.096);
+    transition: all 0.4s;
+}
+
+.glass-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 1px 2px 10px rgba(0, 0, 0, 0.2);
+}
+.img-table{
+  width: 50px !important;
+  height: 50px !important;
+  border-radius: 50px !important;
+}
+.picpro{
+  border-radius: 15px 15px 0 0 ;
+}
+.textstyl{
+  color: black;
+}
+.textstylghaymat{
+  color: seagreen;
+}
+.img-btn{
+  width: 25px !important;
+  height: 25px  !important;
+  border-radius: 50%;
+  transition: all ease-in-out 0.5s;
+}

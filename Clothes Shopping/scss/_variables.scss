@@ -1,0 +1,44 @@
+// فایل متغیرها
+@import url(Font.css);
+
+// رنگ‌های اصلی
+$dark-bg: #0f0f13;
+$darker-bg: #08080b;
+$main-color: #4a6fa5;
+$accent-color: #5d8bf4;
+$text-primary: #e0e0e0;
+$text-secondary: #a0a0a0;
+$gradient-primary: white;
+$btn-bg: #F7F7F7; 
+$glass-effect: rgba(70, 70, 70, 0.39);
+$navbar-bg: moccasin;
+$btn-bg: #F7F7F7;
+$success-color: seagreen;
+
+// سایه‌ها
+$box-shadow-sm: rgba(52,52,52,0.17) 1px 1px 10px;
+$box-shadow-hover: 1px 1px 3px grey;
+$navbar-shadow: cornsilk 1px 1px 10px;
+$card-shadow: 0 2px 10px rgba(0, 0, 0, 0.096);
+$card-shadow-hover: 1px 2px 10px rgba(0, 0, 0, 0.2);
+
+// فاصله‌ها
+$spacer: 1rem;
+$border-radius-sm: 7px;
+$border-radius-md: 15px;
+$border-radius-lg: 20px;
+$border-radius-full: 50px;
+$border-radius-circle: 50%;
+
+// زمان انیمیشن
+$transition-fast: 0.3s;
+$transition-normal: 0.4s;
+$transition-slow: 0.5s;
+
+// فونت‌ها
+$font-main: ff-main, sans-serif;
+$font-black: ff-black, sans-serif;
+$btn-bg: #F7F7F7;
+$border-radius-sm: 7px;
+$box-shadow-hover: 1px 1px 3px grey;
+$box-shadow-sm: rgba(52,52,52,0.17) 1px 1px 10px;
